@@ -1,7 +1,7 @@
 {
   "site_manifest_cache": {
     "sha": "e9a209b53952defc2860408dd3d0dff7fc86d126",
-    "fetched_at": "2026-12-05T03:49:20.058041+09:00",
+    "fetched_at": "2026-12-05T10:36:07.469910+09:00",
     "sites": [
       {
         "name": "VRChatStatus",
@@ -146,55 +146,55 @@
   },
   "sites": {
     "VRChatStatus": {
-      "last_checked": "2026-12-05T03:49:20.061901+09:00",
-      "hash": "177ef715db1664efe5798288260db79462bd29f951ccdb487d8ac37a3c3761da",
-      "last_updated": "2026-12-05T03:49:20.061901+09:00"
+      "last_checked": "2026-12-05T10:36:07.474305+09:00",
+      "hash": "6aff7ba174882e852ab6a68b966be4d64af7a4d163965f45c2d18f56a7436f02",
+      "last_updated": "2026-12-05T10:36:07.474305+09:00"
     },
     "VRChatStatus-ManualGet": {
-      "last_checked": "2026-12-05T03:49:21.421375+09:00",
-      "hash": "4311fa03303a386421843eacab6d0246e435266ce5a159b470ec69009946ac62",
-      "last_updated": "2026-12-05T03:49:21.421375+09:00"
+      "last_checked": "2026-12-05T10:36:09.137839+09:00",
+      "hash": "b12928a7409d344a8512c769e8c16d87377282f6399e43d2fa22c341bad278c2",
+      "last_updated": "2026-12-05T10:36:09.137839+09:00"
     },
     "VRChatStatus.atom": {
-      "last_checked": "2026-12-05T03:49:22.697293+09:00",
-      "hash": "c06e221ba8de4c7631aeada099c97b441d23cc6945dc730cc6285cacaac8dac0",
-      "last_updated": "2026-12-05T03:49:22.697293+09:00"
+      "last_checked": "2026-12-05T10:36:10.576778+09:00",
+      "hash": "c00e3c263d4c4a0a6b85379ddbb1d9f70d663d1d5a5d56dda71fcfc6bc5c1e27",
+      "last_updated": "2026-12-05T10:36:10.576778+09:00"
     },
     "BoothVRChat-ACC": {
-      "last_checked": "2026-12-05T03:49:23.990223+09:00",
-      "hash": "740f45c1f0cd695d7491951926ecac143a55f506777e592216e421ff76ab2642",
-      "last_updated": "2026-12-05T03:49:23.990223+09:00"
+      "last_checked": "2026-12-05T10:36:11.885505+09:00",
+      "hash": "01be996efd841205299801aa12650a50a9041a10b08a98490ce6f1cf809819f0",
+      "last_updated": "2026-12-05T10:36:11.885505+09:00"
     },
     "BoothVRChat-clothe": {
-      "last_checked": "2026-12-05T03:49:54.326667+09:00",
-      "hash": "c44c539a5cab66f44f332a77ca0f5b992ca1bba7aa0627dcc14ba10048e41222",
-      "last_updated": "2026-12-05T03:49:54.326667+09:00"
+      "last_checked": "2026-12-05T10:36:49.029278+09:00",
+      "hash": "4d19647817f8a9bcb27374b99e681afbe9fc6bb6153161e129925115f0c6030c",
+      "last_updated": "2026-12-05T10:36:49.029278+09:00"
     },
     "BoothVRChat-world": {
-      "last_checked": "2026-12-05T03:50:27.622430+09:00",
-      "hash": "1ccb9eca78fdba14e4fb10ce4c16299de7203d91948c5d490ee4a6e06998a7c6",
-      "last_updated": "2026-12-05T03:50:27.622430+09:00"
+      "last_checked": "2026-12-05T10:37:26.066639+09:00",
+      "hash": "bb0b70f957c57d864313ab609475e5d6093207f25b1e85e04259501d2d8adc16",
+      "last_updated": "2026-12-05T10:37:26.066639+09:00"
     },
     "BoothVRChat-avater": {
-      "last_checked": "2026-12-05T03:50:59.413547+09:00",
-      "hash": "4db931e4be9b4a8a2979a5f636634d8e5386e4092a58d0f0f406d978aee1db59",
-      "last_updated": "2026-12-05T03:50:59.413547+09:00"
+      "last_checked": "2026-12-05T10:38:04.566932+09:00",
+      "hash": "d7c4300ce71bdd1722bbd353531b5d48568a83f63d27e7f13e4f032afffbeb1c",
+      "last_updated": "2026-12-05T10:38:04.566932+09:00"
     },
     "CampFireVRChat": {
-      "last_checked": "2026-12-04T18:58:56.752542+09:00",
-      "hash": "b6e719daab28980a283bd120beafafac555ae3b8ddfeeb28e3c2e69d30372409",
-      "last_updated": "2026-12-04T18:58:56.752542+09:00"
+      "last_checked": "2026-12-05T10:39:13.152437+09:00",
+      "hash": "43e07350f4bca416e4b7793eab82f4a0c617b9f51a47b0a31b88a24507fae531",
+      "last_updated": "2026-12-05T10:39:13.152437+09:00"
     },
     "LRCHub-PR": {
       "last_checked": "2026-06-02T22:34:01.443156+09:00"
     },
     "BoothVRChat-SAIL": {
-      "last_checked": "2026-12-05T03:51:33.183911+09:00",
-      "hash": "572e32fb8ac2e6e3b4ebb35b24bee613a24074ba10b31d20029be333649bba61",
-      "last_updated": "2026-12-05T03:51:33.183911+09:00"
+      "last_checked": "2026-12-05T10:38:30.886018+09:00",
+      "hash": "0a8ae4699f0ff88a654e6e7a9dcfc6665a3bab0dcf1037273b3ec78500d4515c",
+      "last_updated": "2026-12-05T10:38:30.886018+09:00"
     },
     "BoothVRChat-X": {
-      "last_checked": "2026-12-05T03:52:08.429418+09:00"
+      "last_checked": "2026-12-05T10:39:12.933576+09:00"
     }
   }
 }
