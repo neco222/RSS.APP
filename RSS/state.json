@@ -1,7 +1,7 @@
 {
   "site_manifest_cache": {
     "sha": "e9a209b53952defc2860408dd3d0dff7fc86d126",
-    "fetched_at": "2026-12-06T17:13:21.363225+09:00",
+    "fetched_at": "2026-12-07T02:14:04.959519+09:00",
     "sites": [
       {
         "name": "VRChatStatus",
@@ -146,39 +146,39 @@
   },
   "sites": {
     "VRChatStatus": {
-      "last_checked": "2026-12-06T17:13:21.367937+09:00",
-      "hash": "747e0d89b9ef5c6c5f71e765930b86aae97bf77e39bca06cede5da0211095879",
-      "last_updated": "2026-12-06T17:13:21.367937+09:00"
+      "last_checked": "2026-12-07T02:14:04.964638+09:00",
+      "hash": "42c8c3a7917e57294b9bec42d3086c1a20a8c7ecd127cfba7609a83327be8bf4",
+      "last_updated": "2026-12-07T02:14:04.964638+09:00"
     },
     "VRChatStatus-ManualGet": {
-      "last_checked": "2026-12-06T17:13:23.581217+09:00",
-      "hash": "c32ed45e672c34dfa2409fcbb77ceb62692a2bfcfc41436953d0a9a586b99f7d",
-      "last_updated": "2026-12-06T17:13:23.581217+09:00"
+      "last_checked": "2026-12-07T02:14:06.817135+09:00",
+      "hash": "c0d25c7fc78bdb74cda75a0ef3e1886341777f0ed9fa4e5e4c7494a124fc2ea6",
+      "last_updated": "2026-12-07T02:14:06.817135+09:00"
     },
     "VRChatStatus.atom": {
-      "last_checked": "2026-12-06T17:13:25.834944+09:00",
-      "hash": "fea96729c23571a9dcab213255424c870e4fca2fda9c568f9eddcdc573a7754e",
-      "last_updated": "2026-12-06T17:13:25.834944+09:00"
+      "last_checked": "2026-12-07T02:14:08.975483+09:00",
+      "hash": "569fc223a42b5433a33d388b6d1e86ad8101b0daab28a93befc7f0703ebd9eb4",
+      "last_updated": "2026-12-07T02:14:08.975483+09:00"
     },
     "BoothVRChat-ACC": {
-      "last_checked": "2026-12-06T17:13:27.827917+09:00",
-      "hash": "3970c60f78c7bd08ca58e5be5276cbe2433b0a946077807cf6c6c5ec904318a6",
-      "last_updated": "2026-12-06T17:13:27.827917+09:00"
+      "last_checked": "2026-12-07T02:14:11.337686+09:00",
+      "hash": "2f0d1042cd8c384b1b6c0a8b50f53ba2e6b63715a2479a989a60fb5620eec583",
+      "last_updated": "2026-12-07T02:14:11.337686+09:00"
     },
     "BoothVRChat-clothe": {
-      "last_checked": "2026-12-06T17:14:04.041301+09:00",
-      "hash": "9be9f4af5966180c326e4e62746ff4d2843bfdb6c374d24dde83250c54f9296b",
-      "last_updated": "2026-12-06T17:14:04.041301+09:00"
+      "last_checked": "2026-12-07T02:14:39.940295+09:00",
+      "hash": "b0b0853962b52894c9e9926b22132de83b079f889e4014488b990b30969e92cf",
+      "last_updated": "2026-12-07T02:14:39.940295+09:00"
     },
     "BoothVRChat-world": {
-      "last_checked": "2026-12-06T17:14:41.390195+09:00",
-      "hash": "f0ec03fd9c63661d3892d543f54e6f7dced68eaa1c2b663fdd3bb390ca806132",
-      "last_updated": "2026-12-06T17:14:41.390195+09:00"
+      "last_checked": "2026-12-07T02:15:17.529933+09:00",
+      "hash": "aecafdf8f280953663865137658c584653413cfb51917d6b6f3df8b09556dcbe",
+      "last_updated": "2026-12-07T02:15:17.529933+09:00"
     },
     "BoothVRChat-avater": {
-      "last_checked": "2026-12-06T17:15:16.725824+09:00",
-      "hash": "7b978c0da6c17006a0032d38ffcfb2c69403e5298b50cc89ee39d5e684ceeac9",
-      "last_updated": "2026-12-06T17:15:16.725824+09:00"
+      "last_checked": "2026-12-07T02:15:54.357218+09:00",
+      "hash": "e51a22a68d92fe50ff4e26b3ea1853d0bf0bee68026c27dd24c3eae91936c4d8",
+      "last_updated": "2026-12-07T02:15:54.357218+09:00"
     },
     "CampFireVRChat": {
       "last_checked": "2026-12-06T17:16:31.459500+09:00",
@@ -189,12 +189,12 @@
       "last_checked": "2026-06-02T22:34:01.443156+09:00"
     },
     "BoothVRChat-SAIL": {
-      "last_checked": "2026-12-06T17:15:49.976678+09:00",
-      "hash": "16a3869ada5d9c5590c410beada8c4eaf8c62c545680bfbb3f98db8b7a6f4567",
-      "last_updated": "2026-12-06T17:15:49.976678+09:00"
+      "last_checked": "2026-12-07T02:16:16.186036+09:00",
+      "hash": "451fea3324aae1f92b6df7c086bc9cc2988a72a2be7f01c835086a70979a89f0",
+      "last_updated": "2026-12-07T02:16:16.186036+09:00"
     },
     "BoothVRChat-X": {
-      "last_checked": "2026-12-06T17:16:31.217047+09:00"
+      "last_checked": "2026-12-07T02:16:45.047192+09:00"
     }
   }
 }
