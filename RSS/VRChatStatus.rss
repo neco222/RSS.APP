@@ -4,12 +4,30 @@
     <title>VRChat Status - Incident History</title>
     <link>https://status.vrchat.com</link>
     <description>Statuspage</description>
-    <pubDate>Wed, 16 Dec 2026 15:30:09 +0000</pubDate>
+    <pubDate>Wed, 16 Dec 2026 22:44:33 +0000</pubDate>
+    <item>
+      <title>Realtime Networking Maintenance (USW, USE, EU)</title>
+      <description>
+&lt;p&gt;&lt;strong&gt;THIS IS A SCHEDULED EVENT Dec &lt;var data-var='date'&gt;17&lt;/var&gt;, &lt;var data-var='time'&gt;10:00&lt;/var&gt; - &lt;var data-var='time'&gt;14:00&lt;/var&gt; UTC&lt;/strong&gt;&lt;/p&gt; &lt;p&gt; &lt;small&gt;Dec &lt;var data-var='date'&gt;16&lt;/var&gt;, &lt;var data-var='time'&gt;16:52&lt;/var&gt; UTC&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Scheduled&lt;/strong&gt; - We will be performing maintenance across our realtime networking servers during this time. Expect one or more disconnects in instances on affected regions during the maintenance window. &lt;/p&gt;      </description>
+      <pubDate>Thu, 17 Dec 2026 19:00:00 +0900</pubDate>
+      <maintenanceEndDate>Thu, 17 Dec 2026 14:00:00 +0000</maintenanceEndDate>
+      <link>https://status.vrchat.com/incidents/jw3v9llmy7mq</link>
+      <guid>https://status.vrchat.com/incidents/jw3v9llmy7mq</guid>
+    </item>
+    <item>
+      <title>Realtime Networking Maintenance (JP)</title>
+      <description>
+&lt;p&gt;&lt;strong&gt;THIS IS A SCHEDULED EVENT Dec &lt;var data-var='date'&gt;17&lt;/var&gt;, &lt;var data-var='time'&gt;08:30&lt;/var&gt; - &lt;var data-var='time'&gt;12:30&lt;/var&gt; UTC&lt;/strong&gt;&lt;/p&gt; &lt;p&gt; &lt;small&gt;Dec &lt;var data-var='date'&gt;16&lt;/var&gt;, &lt;var data-var='time'&gt;16:52&lt;/var&gt; UTC&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Scheduled&lt;/strong&gt; - We will be performing maintenance across our realtime networking servers during this time. Expect one or more disconnects in instances on affected regions during the maintenance window. &lt;/p&gt;      </description>
+      <pubDate>Thu, 17 Dec 2026 17:30:00 +0900</pubDate>
+      <maintenanceEndDate>Thu, 17 Dec 2026 12:30:00 +0000</maintenanceEndDate>
+      <link>https://status.vrchat.com/incidents/z8rg7jtlnlr1</link>
+      <guid>https://status.vrchat.com/incidents/z8rg7jtlnlr1</guid>
+    </item>
     <item>
       <title>Realtime Networking Maintenance (All Regions)</title>
       <description>
-&lt;p&gt; &lt;small&gt;Dec &lt;var data-var='date'&gt;16&lt;/var&gt;, &lt;var data-var='time'&gt;15:30&lt;/var&gt; UTC&lt;/small&gt;&lt;br&gt; &lt;strong&gt;In progress&lt;/strong&gt; - Scheduled maintenance is currently in progress. We will provide updates as necessary. &lt;/p&gt; &lt;p&gt; &lt;small&gt;Dec &lt;var data-var='date'&gt;16&lt;/var&gt;, &lt;var data-var='time'&gt;15:16&lt;/var&gt; UTC&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Scheduled&lt;/strong&gt; - We will be performing maintenance across our realtime networking servers during this time. Expect one or more disconnects in instances on affected regions during the maintenance window. &lt;/p&gt;      </description>
-      <pubDate>Thu, 17 Dec 2026 00:30:09 +0900</pubDate>
+&lt;p&gt; &lt;small&gt;Dec &lt;var data-var='date'&gt;16&lt;/var&gt;, &lt;var data-var='time'&gt;16:53&lt;/var&gt; UTC&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Completed&lt;/strong&gt; - The scheduled maintenance has been completed. &lt;/p&gt; &lt;p&gt; &lt;small&gt;Dec &lt;var data-var='date'&gt;16&lt;/var&gt;, &lt;var data-var='time'&gt;15:30&lt;/var&gt; UTC&lt;/small&gt;&lt;br&gt; &lt;strong&gt;In progress&lt;/strong&gt; - Scheduled maintenance is currently in progress. We will provide updates as necessary. &lt;/p&gt; &lt;p&gt; &lt;small&gt;Dec &lt;var data-var='date'&gt;16&lt;/var&gt;, &lt;var data-var='time'&gt;15:16&lt;/var&gt; UTC&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Scheduled&lt;/strong&gt; - We will be performing maintenance across our realtime networking servers during this time. Expect one or more disconnects in instances on affected regions during the maintenance window. &lt;/p&gt;      </description>
+      <pubDate>Thu, 17 Dec 2026 01:53:50 +0900</pubDate>
       <maintenanceEndDate>Wed, 16 Dec 2026 19:30:00 +0000</maintenanceEndDate>
       <link>https://status.vrchat.com/incidents/khm7ysndc0f6</link>
       <guid>https://status.vrchat.com/incidents/khm7ysndc0f6</guid>
@@ -202,24 +220,6 @@
       <maintenanceEndDate>Wed, 22 Jul 2026 11:00:00 +0000</maintenanceEndDate>
       <link>https://status.vrchat.com/incidents/pcr0s1bvsflx</link>
       <guid>https://status.vrchat.com/incidents/pcr0s1bvsflx</guid>
-    </item>
-    <item>
-      <title>Realtime Networking Maintenance (EU)</title>
-      <description>
-&lt;p&gt; &lt;small&gt;Jul &lt;var data-var='date'&gt;16&lt;/var&gt;, &lt;var data-var='time'&gt;10:30&lt;/var&gt; UTC&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Completed&lt;/strong&gt; - The scheduled maintenance has been completed. &lt;/p&gt; &lt;p&gt; &lt;small&gt;Jul &lt;var data-var='date'&gt;16&lt;/var&gt;, &lt;var data-var='time'&gt;07:30&lt;/var&gt; UTC&lt;/small&gt;&lt;br&gt; &lt;strong&gt;In progress&lt;/strong&gt; - Scheduled maintenance is currently in progress. We will provide updates as necessary. &lt;/p&gt; &lt;p&gt; &lt;small&gt;Jul &lt;var data-var='date'&gt;15&lt;/var&gt;, &lt;var data-var='time'&gt;16:02&lt;/var&gt; UTC&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Scheduled&lt;/strong&gt; - We will be performing maintenance across our realtime networking servers during this time. Expect one or more disconnects in instances on affected regions during the maintenance window. &lt;/p&gt;      </description>
-      <pubDate>Thu, 16 Jul 2026 19:30:15 +0900</pubDate>
-      <maintenanceEndDate>Thu, 16 Jul 2026 10:30:00 +0000</maintenanceEndDate>
-      <link>https://status.vrchat.com/incidents/6vh7llg8dgzn</link>
-      <guid>https://status.vrchat.com/incidents/6vh7llg8dgzn</guid>
-    </item>
-    <item>
-      <title>Maintenance Window</title>
-      <description>
-&lt;p&gt; &lt;small&gt;Jul &lt;var data-var='date'&gt;15&lt;/var&gt;, &lt;var data-var='time'&gt;20:51&lt;/var&gt; UTC&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Completed&lt;/strong&gt; - The scheduled maintenance has been completed. &lt;/p&gt; &lt;p&gt; &lt;small&gt;Jul &lt;var data-var='date'&gt;15&lt;/var&gt;, &lt;var data-var='time'&gt;17:30&lt;/var&gt; UTC&lt;/small&gt;&lt;br&gt; &lt;strong&gt;In progress&lt;/strong&gt; - Scheduled maintenance is currently in progress. We will provide updates as necessary. &lt;/p&gt; &lt;p&gt; &lt;small&gt;Jul &lt;var data-var='date'&gt;14&lt;/var&gt;, &lt;var data-var='time'&gt;23:13&lt;/var&gt; UTC&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Scheduled&lt;/strong&gt; - We will be monitoring a special maintenance at this time. No services should be affected. &lt;/p&gt;      </description>
-      <pubDate>Thu, 16 Jul 2026 05:51:58 +0900</pubDate>
-      <maintenanceEndDate>Wed, 15 Jul 2026 21:30:00 +0000</maintenanceEndDate>
-      <link>https://status.vrchat.com/incidents/y8rrxmtz20pf</link>
-      <guid>https://status.vrchat.com/incidents/y8rrxmtz20pf</guid>
     </item>
   </channel>
 </rss>
