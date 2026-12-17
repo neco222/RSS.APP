@@ -4,7 +4,7 @@
     <title>VRChat Status - Incident History</title>
     <link>https://status.vrchat.com</link>
     <description>Statuspage</description>
-    <pubDate>Thu, 17 Dec 2026 02:09:37 +0000</pubDate>
+    <pubDate>Thu, 17 Dec 2026 09:50:29 +0000</pubDate>
     <item>
       <title>Realtime Networking Maintenance (USW, USE, EU)</title>
       <description>
@@ -17,8 +17,8 @@
     <item>
       <title>Realtime Networking Maintenance (JP)</title>
       <description>
-&lt;p&gt;&lt;strong&gt;THIS IS A SCHEDULED EVENT Dec &lt;var data-var='date'&gt;17&lt;/var&gt;, &lt;var data-var='time'&gt;08:30&lt;/var&gt; - &lt;var data-var='time'&gt;12:30&lt;/var&gt; UTC&lt;/strong&gt;&lt;/p&gt; &lt;p&gt; &lt;small&gt;Dec &lt;var data-var='date'&gt;16&lt;/var&gt;, &lt;var data-var='time'&gt;16:52&lt;/var&gt; UTC&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Scheduled&lt;/strong&gt; - We will be performing maintenance across our realtime networking servers during this time. Expect one or more disconnects in instances on affected regions during the maintenance window. &lt;/p&gt;      </description>
-      <pubDate>Thu, 17 Dec 2026 17:30:00 +0900</pubDate>
+&lt;p&gt; &lt;small&gt;Dec &lt;var data-var='date'&gt;17&lt;/var&gt;, &lt;var data-var='time'&gt;08:30&lt;/var&gt; UTC&lt;/small&gt;&lt;br&gt; &lt;strong&gt;In progress&lt;/strong&gt; - Scheduled maintenance is currently in progress. We will provide updates as necessary. &lt;/p&gt; &lt;p&gt; &lt;small&gt;Dec &lt;var data-var='date'&gt;16&lt;/var&gt;, &lt;var data-var='time'&gt;16:52&lt;/var&gt; UTC&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Scheduled&lt;/strong&gt; - We will be performing maintenance across our realtime networking servers during this time. Expect one or more disconnects in instances on affected regions during the maintenance window. &lt;/p&gt;      </description>
+      <pubDate>Thu, 17 Dec 2026 17:30:09 +0900</pubDate>
       <maintenanceEndDate>Thu, 17 Dec 2026 12:30:00 +0000</maintenanceEndDate>
       <link>https://status.vrchat.com/incidents/z8rg7jtlnlr1</link>
       <guid>https://status.vrchat.com/incidents/z8rg7jtlnlr1</guid>
