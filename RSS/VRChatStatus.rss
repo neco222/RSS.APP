@@ -4,7 +4,15 @@
     <title>VRChat Status - Incident History</title>
     <link>https://status.vrchat.com</link>
     <description>Statuspage</description>
-    <pubDate>Sun, 27 Dec 2026 09:09:48 +0000</pubDate>
+    <pubDate>Sun, 27 Dec 2026 10:45:24 +0000</pubDate>
+    <item>
+      <title>Realtime Networking Performance Issues (USE)</title>
+      <description>
+&lt;p&gt; &lt;small&gt;Dec &lt;var data-var='date'&gt;27&lt;/var&gt;, &lt;var data-var='time'&gt;10:45&lt;/var&gt; UTC&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Update&lt;/strong&gt; - Issue is occurring again, switching to an instance not in the US East is recommended. &lt;/p&gt; &lt;p&gt; &lt;small&gt;Dec &lt;var data-var='date'&gt;27&lt;/var&gt;, &lt;var data-var='time'&gt;09:44&lt;/var&gt; UTC&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Monitoring&lt;/strong&gt; - The issue appears to have calmed and are in touch with our upstream server provider to investigate further. We'll share an update if anything changes. &lt;/p&gt; &lt;p&gt; &lt;small&gt;Dec &lt;var data-var='date'&gt;27&lt;/var&gt;, &lt;var data-var='time'&gt;09:31&lt;/var&gt; UTC&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Investigating&lt;/strong&gt; - We're observing upstream provider network connectivity issues with our realtime servers which may result in timeouts and degraded performance across instances hosted in this region along with those local to this region compared to other regions.&lt;br /&gt;&lt;br /&gt;Other regions appear to be unaffected by this issue, for the time being you may temporarily want to choose a different region during instance creation while we're investigating this incident with our provider. &lt;/p&gt;      </description>
+      <pubDate>Sun, 27 Dec 2026 19:45:24 +0900</pubDate>
+      <link>https://status.vrchat.com/incidents/g76jgnrk79yy</link>
+      <guid>https://status.vrchat.com/incidents/g76jgnrk79yy</guid>
+    </item>
     <item>
       <title>Realtime Networking Maintenance (USW, USE, EU)</title>
       <description>
@@ -211,15 +219,6 @@
       <maintenanceEndDate>Wed, 22 Jul 2026 12:00:00 +0000</maintenanceEndDate>
       <link>https://status.vrchat.com/incidents/019t7hmk9qdr</link>
       <guid>https://status.vrchat.com/incidents/019t7hmk9qdr</guid>
-    </item>
-    <item>
-      <title>Realtime Networking Maintenance (JP)</title>
-      <description>
-&lt;p&gt; &lt;small&gt;Jul &lt;var data-var='date'&gt;22&lt;/var&gt;, &lt;var data-var='time'&gt;11:00&lt;/var&gt; UTC&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Completed&lt;/strong&gt; - The scheduled maintenance has been completed. &lt;/p&gt; &lt;p&gt; &lt;small&gt;Jul &lt;var data-var='date'&gt;22&lt;/var&gt;, &lt;var data-var='time'&gt;07:00&lt;/var&gt; UTC&lt;/small&gt;&lt;br&gt; &lt;strong&gt;In progress&lt;/strong&gt; - Scheduled maintenance is currently in progress. We will provide updates as necessary. &lt;/p&gt; &lt;p&gt; &lt;small&gt;Jul &lt;var data-var='date'&gt;21&lt;/var&gt;, &lt;var data-var='time'&gt;16:01&lt;/var&gt; UTC&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Scheduled&lt;/strong&gt; - We will be performing maintenance across our realtime networking servers during this time. Expect one or more disconnects in instances on affected regions during the maintenance window. &lt;/p&gt;      </description>
-      <pubDate>Wed, 22 Jul 2026 20:00:07 +0900</pubDate>
-      <maintenanceEndDate>Wed, 22 Jul 2026 11:00:00 +0000</maintenanceEndDate>
-      <link>https://status.vrchat.com/incidents/pcr0s1bvsflx</link>
-      <guid>https://status.vrchat.com/incidents/pcr0s1bvsflx</guid>
     </item>
   </channel>
 </rss>
