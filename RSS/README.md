@@ -1,4 +1,14 @@
 ## Update log
+- 2027-01-01 10:40:46 JST - VRChatStatus
+- 2027-01-01 10:40:48 JST - VRChatStatus-ManualGet
+- 2027-01-01 10:40:49 JST - VRChatStatus.atom
+- 2027-01-01 10:40:51 JST - BoothVRChat-ACC
+- 2027-01-01 10:41:26 JST - BoothVRChat-clothe
+- 2027-01-01 10:41:57 JST - BoothVRChat-world
+- 2027-01-01 10:42:28 JST - BoothVRChat-avater
+- 2027-01-01 10:43:00 JST - BoothVRChat-SAIL
+- 2027-01-01 10:43:37 JST - CampFireVRChat
+
 - 2027-01-01 05:39:26 JST - VRChatStatus
 - 2027-01-01 05:39:27 JST - VRChatStatus-ManualGet
 - 2027-01-01 05:39:29 JST - VRChatStatus.atom
