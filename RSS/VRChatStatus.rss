@@ -4,7 +4,15 @@
     <title>VRChat Status - Incident History</title>
     <link>https://status.vrchat.com</link>
     <description>Statuspage</description>
-    <pubDate>Fri, 01 Jan 2027 01:24:50 +0000</pubDate>
+    <pubDate>Fri, 01 Jan 2027 07:34:40 +0000</pubDate>
+    <item>
+      <title>API Performance Issues</title>
+      <description>
+&lt;p&gt; &lt;small&gt;Jan &lt;var data-var='date'&gt; 1&lt;/var&gt;, &lt;var data-var='time'&gt;06:04&lt;/var&gt; UTC&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Resolved&lt;/strong&gt; - This incident has been resolved. &lt;/p&gt; &lt;p&gt; &lt;small&gt;Jan &lt;var data-var='date'&gt; 1&lt;/var&gt;, &lt;var data-var='time'&gt;05:16&lt;/var&gt; UTC&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Monitoring&lt;/strong&gt; - We've implemented mitigations and are seeing latency and errors return to normal levels. We will continue monitoring to ensure things remain stable. &lt;/p&gt; &lt;p&gt; &lt;small&gt;Jan &lt;var data-var='date'&gt; 1&lt;/var&gt;, &lt;var data-var='time'&gt;05:01&lt;/var&gt; UTC&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Investigating&lt;/strong&gt; - We're aware of and are investigating degraded performance and instability of our API systems causing the VRChat client and website to stop functioning normally. &lt;/p&gt;      </description>
+      <pubDate>Fri, 01 Jan 2027 15:04:21 +0900</pubDate>
+      <link>https://status.vrchat.com/incidents/08gpnbspdwdh</link>
+      <guid>https://status.vrchat.com/incidents/08gpnbspdwdh</guid>
+    </item>
     <item>
       <title>Realtime Networking Maintenance (USW, USE, EU)</title>
       <description>
@@ -211,14 +219,6 @@
       <maintenanceEndDate>Thu, 06 Aug 2026 20:00:00 +0000</maintenanceEndDate>
       <link>https://status.vrchat.com/incidents/5vqnzl32p8k1</link>
       <guid>https://status.vrchat.com/incidents/5vqnzl32p8k1</guid>
-    </item>
-    <item>
-      <title>Realtime Networking Performance Issues</title>
-      <description>
-&lt;p&gt; &lt;small&gt;Aug &lt;var data-var='date'&gt; 6&lt;/var&gt;, &lt;var data-var='time'&gt;11:49&lt;/var&gt; UTC&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Resolved&lt;/strong&gt; - This incident has been resolved. &lt;/p&gt; &lt;p&gt; &lt;small&gt;Aug &lt;var data-var='date'&gt; 5&lt;/var&gt;, &lt;var data-var='time'&gt;12:05&lt;/var&gt; UTC&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Monitoring&lt;/strong&gt; - The issues seen earlier appear to have cleared some time ago however investigation into the root cause is still ongoing with our upstream providers. We will be continuing to monitor things closely. &lt;/p&gt; &lt;p&gt; &lt;small&gt;Aug &lt;var data-var='date'&gt; 5&lt;/var&gt;, &lt;var data-var='time'&gt;01:35&lt;/var&gt; UTC&lt;/small&gt;&lt;br&gt; &lt;strong&gt;Investigating&lt;/strong&gt; - We're observing upstream provider network connectivity issues with our realtime servers which may result in timeouts across all regions. &lt;br /&gt;&lt;br /&gt;Additionally we are seeing degraded performance for instances hosted in the USW region, other regions appear to be unaffected by this issue, for the time being you may temporarily want to choose a different region during instance creation while we're investigating this incident with our provider. &lt;/p&gt;      </description>
-      <pubDate>Thu, 06 Aug 2026 20:49:49 +0900</pubDate>
-      <link>https://status.vrchat.com/incidents/kc0pcqmftppl</link>
-      <guid>https://status.vrchat.com/incidents/kc0pcqmftppl</guid>
     </item>
   </channel>
 </rss>
